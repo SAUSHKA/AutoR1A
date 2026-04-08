@@ -1,0 +1,208 @@
+<DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <title>Головна</title>
+</head>
+<body>
+    <header class="main-header">
+      <div class="btn-container">
+<button class="btn-register" id="registerBtn">📝 Реєстрація</button>
+<button class="btn-login" id="loginBtn">👤 Увійти</button>
+</div>
+<div class="modal-overlay" id="loginModal">
+  <div class="modal">
+    <button class="modal-close" id="loginModalClose">✕</button>
+    <div id="loginView">
+      <h2 style="color:#fff;text-align:center;margin-bottom:20px;">Вхід в AutoR1A</h2>
+      <form id="loginForm">
+        <input type="text" id="loginEmail" placeholder="Email або телефон" required>
+        <input type="text" id="regTelegram" placeholder="Ваш Telegram (@username)" required>
+        <input type="password" id="loginPassword" placeholder="Пароль" required>
+        <button class="modal-btn" type="submit">Увійти</button>
+        <p style="color:#aaa;text-align:center;margin-top:12px;font-size:13px;">
+          Немає акаунту? <span class="switch-link" id="goRegister">Зареєструватись</span>
+        </p>
+      </form>
+    </div>
+    <div id="registerView" style="display:none;">
+      <h2 style="color:#fff;text-align:center;margin-bottom:20px;">Реєстрація</h2>
+      <form id="registerForm">
+        <div class="modal-row">
+          <input type="text" id="regName" placeholder="Ім'я" required>
+          <input type="text" id="regSurname" placeholder="Прізвище" required>
+        </div>
+        <input type="email" id="regEmail" placeholder="Email" required>
+        <input type="tel" id="regPhone" placeholder="Телефон" required>
+        <input type="text" id="regTelegram" placeholder="Ваш Telegram (@username)" required>
+        <input type="password" id="regPassword" placeholder="Пароль" required>
+        <input type="password" id="regPassword2" placeholder="Повторіть пароль" required>
+        <div class="file-upload-area" id="fileUploadArea">
+          <input type="file" id="regAvatar" accept="image/*" style="display:none;">
+          <div id="fileUploadLabel">
+            📁 Завантажити фото профілю<br>
+            <span style="font-size:11px;color:#aaa;">PNG, JPG до 5MB</span>
+          </div>
+          <img id="avatarPreview" src="" alt="" style="display:none;width:80px;height:80px;border-radius:50%;object-fit:cover;margin:8px auto;display:none;">
+        </div>
+        <button class="modal-btn" type="submit">Зареєструватись</button>
+        <p style="color:#aaa;text-align:center;margin-top:12px;font-size:13px;">
+          Вже є акаунт? <span class="switch-link" id="goLogin">Увійти</span>
+        </p>
+      </form>
+    </div>
+  </div>
+</div>
+        <img src="image.jpg" alt="logo" class="header-logo">
+        <div class="logo-text">
+            <span class="logo-letter">A</span>
+            <span class="logo-letter">u</span>
+            <span class="logo-letter">t</span>
+            <span class="logo-letter">o</span>
+            <span class="logo-letter">R</span>
+            <span class="logo-letter">1</span>
+            <span class="logo-letter">A</span>
+        </div>
+        <nav id="sideNav">
+        <a href="low.html" class="low">Нижчий клас</a>
+        <a href="mid.html" class="mid">Середній клас</a>
+        <a href="high.html" class="high">Вищий клас</a>
+        <a href="index.html" class="reset">Скинути</a>
+          <a href="Main.html" class="nav-link main-link">Головна</a>
+    </nav>
+    
+        
+      <section class="hero">
+            <div class="hero-content">
+                <h1 class="title">
+                    Auto<span>R1A</span>
+                </h1>
+
+                <p class="subtitle">
+                    Знайдіть свій ідеальний автомобіль
+                </p>
+
+                <a href="index.html" class="hero-btn" id="browseBtn"  >
+                    Переглянути авто
+                </a>
+            </div>
+        </section>
+    </header>
+    <main>
+      <section class="about-us">
+     <h2>Про AutoR1A</h2>
+     <p>
+        AutoR1A — це найбільший автомобільний маркетплейс України, де переплітаються мрії та реальність кожного водія. Тисячи користувачів щодня знаходять тут свій ідеальний автомобіль — від компактних міських автомобілів до потужних позашляховиків.
+      </p>
+     <p>
+        Наша унікальна система "Перевірених авто" дає вам повний контроль: реальний VIN-код, детальну історію пробігу, інформацію про аварії та кількість попередніх власників. Ви можете прийняти рішення з впевненістю, ще не побачивши машину.
+      </p>
+     <p>
+        Зручні фільтри пошуку, прозора інформація про ціни та надійність платформи роблять AutoR1A вибором номер одна для мільйонів українців. Ми не просто продаємо車 — ми будуємо довіру.
+      </p>
+      <img class="main-img" src="https://img.freepik.com/free-photo/confident-look-modern-stylish-bearded-businessman-automobile-saloon_146671-16003.jpg">
+      <img class="main-img" src="https://img.freepik.com/free-photo/handsome-business-man-choosing-car-car-showroom_1303-20903.jpg?semt=ais_hybrid&w=740&q=80">
+      <img class="main-img" src="https://media.istockphoto.com/id/1177251851/ru/%D1%84%D0%BE%D1%82%D0%BE/%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%BC%D0%B5%D0%BD-%D0%B2-%D0%BC%D0%B0%D1%88%D0%B8%D0%BD%D0%B5.jpg?s=612x612&w=0&k=20&c=on1NHmRtceUrk3rSpdKd0s5aH1_k6ZPPyYog63O0KLE=">
+      <img class="main-img" src="https://st4.depositphotos.com/4218696/41804/i/450/depositphotos_418048396-stock-photo-excited-businessman-driving-car-to.jpg">
+      <img class="main-img" src="https://st2.depositphotos.com/1071909/8865/i/450/depositphotos_88651768-stock-photo-car-automobile-insurance.jpg">
+      <img class="main-img" src="https://img.freepik.com/premium-photo/businessman-businesswoman-sitting-limousine-young-busi_361425-5598.jpg">
+      </section>
+        <section class="main">
+            <h2>Наша Історія</h2>
+            <p>
+                AutoR1A була заснована у 2010 році групою ентузіастів автомобілів, які прагнули створити автосалон, який би став символом якості та надійності. З самого початку ми поставили перед собою мету не просто продавати автомобілі, а створювати довгострокові відносини з нашими клієнтами.
+            </p>
+            <p>
+                За роки роботи ми розширили свій асортимент, включивши в нього найновіші моделі від провідних виробників. Ми також впровадили інноваційні технології для покращення обслуговування клієнтів, такі як онлайн-консультації та віртуальні тури по салону.
+            </p>
+            <p>
+                Сьогодні AutoR1A є одним з провідних автосалонів у регіоні, відомим своєю відданістю якості та задоволенню потреб клієнтів. Ми продовжуємо розвиватися і вдосконалюватися, щоб забезпечити найкращий досвід покупки автомобіля для кожного нашого клієнта.
+            </p>
+        </section>
+      <section class="contact-us">
+        <div class="contact-container">
+          <div class="contact-left">
+            <h2>Залишіть свої контакти</h2>
+            <p>Заповніть форму, і наш спеціаліст зв'яжеться з вами якомога швидше</p>
+          </div>
+          <div class="contact-right">
+            <form class="contact-form">
+              <input type="text" placeholder="Ваше ім'я" required>
+              <input type="email" placeholder="Ваш email" required>
+              <input type="tel" placeholder="Ваш телефон" required>
+              <textarea placeholder="Ваше повідомлення" rows="5" required></textarea>
+              <button type="submit" class="contact-btn">Відправити</button>
+            </form>
+          </div>
+        </div>
+      </section>
+      </main>
+   </div>
+    </div>
+    </main>  
+    <footer id="Contacts" class="footer">
+  <div class="footer-column">
+    <h4>Компанія</h4>
+    <ul>
+      <li><a href="#about">Про нас</a></li>
+      <li><a href="#services">Наші послуги</a></li>
+      <li><a href="#privacy">Політика конфіденційності</a></li>
+      <li><a href="#terms">Умови використання</a></li>
+    </ul>
+  </div>
+  
+
+  <div class="footer-column">
+    <h4>Допомога</h4>
+    <ul>
+      <li><a href="#faq">FAQ</a></li>
+      <li><a href="#delivery">Доставка</a></li>
+      <li><a href="#returns">Повернення</a></li>
+      <li><a href="#payment">Оплата</a></li>
+    </ul>
+  </div>
+<div class="footer-column">
+    <h4>Сервіси</h4>
+    <ul>
+      <li><a href="#fa">Підбір авто</a></li>
+      <li><a href="#delivry">VIN-перевірка</a></li>
+      <li><a href="#retuns">Кредит</a></li>
+      <li><a href="#paymnt">Trade-in</a></li>
+    <ul>
+  </div>
+  
+  <div class="footer-column">
+    <h4>Ми в соцмережах</h4>
+    <div class="social-icons">
+      <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS1hwf81TGukBQPipbMl5cExG1fWbuKEfeucA&s" alt="Facebook"></a>
+      <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSuH7c5cLpGehi0b4iQk90fXUzC9p7Ebla13w&s" alt="Instagram"></a>
+      <a href="#"><img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSr_8cOCNTmfp96C563Tv1y8BguWtMr1G2bA&s" alt="TikTok"></a>
+    </div>
+  </div>
+
+</footer>
+<div class="modal-overlay" id="checkoutModal">
+  <div class="modal">
+    <button class="modal-close" id="modalClose">✕</button>
+    <form id="checkoutForm">
+      <div class="modal-row">
+        <input type="text" placeholder="Ім'я" required>
+        <input type="text" placeholder="Прізвище" required>
+      </div>
+      <input type="tel" placeholder="Телефон" required>
+      <inut type="email" placeholder="Email" required>
+      <input type="text" placeholder="Ваш Telegram (@username)" required>
+      input type="tex" placeholder="Номер картки" maxlength="19" required>
+      <div class="modal-row">
+        <input type="text" placeholder="ММ/РР" maxlength="5" required>
+        <input type="text" placeholder="CVV" maxlength="3" required>
+      </div>
+      <button class="modal-btn" type="submit">Підтвердити замовлення</button>
+    </form>
+  </div>
+</div>
+  <script src="script.js"></script>
+</body>
+</html
